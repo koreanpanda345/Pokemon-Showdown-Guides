@@ -81,7 +81,7 @@ First, we will create a user ‘showdown’ that will be running the processes, 
 
 ```bash
 sudo useradd -m showdown -s /bin/bash
-sudo passwd shwdown
+sudo passwd showdown
 ```
 
 Now, you need to import your github forks of PS! and PS!client, replacing [yourgit] of course with your own link.
